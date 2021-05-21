@@ -6,7 +6,7 @@ In this package in the scenes folder you can find an example scene demenstrating
 
 To use the scene you will need to set up unity XR managment or replace the TrackedPosedDrivers in the scene with SteamVR_Tracked_Pose_Drivers or whatever solution you prefer.
 
-After this you should be able to run the scene with the DecaMove connected and see the arrow following the movment of the device. Callibration is currently parred to a single button press, so to calibrate the move simply look forward and click the button on the device.
+After this you should be able to run the scene with the DecaMove connected and see the arrow following the movement of the device. Callibration is currently parred to a single button press, so to calibrate the move simply look forward and click the button on the device.
 
 # DecaMoveBehaviour
 The DecaMoveBehaviour should be all you need to implement the DecaMove into your project. Simply place the script onto the GameObject that you want to follow the rotation of the move and you're basically done. 
