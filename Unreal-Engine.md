@@ -1,4 +1,5 @@
 # Installing
+(At time of this Wiki being updated it is unreleased)
 To install the SDK just take the latest zip of the plugin from the releases page and copy it into the plugins folder of the project you want to use it in.
 
 # Blueprints 
